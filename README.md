@@ -1,15 +1,3 @@
----
-title: AI Excel Entity Extractor
-emoji: 🔍
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.45.0
-app_file: app.py
-pinned: false
-license: mit
----
-
 # 🔍 AI Excel Entity Extractor
 
 An AI-powered Streamlit app that extracts structured entities (names, emails, dates, companies, and more) from any Excel spreadsheet. No training data or labeling required.
