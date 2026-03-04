@@ -1,0 +1,6 @@
+streamlit
+pandas
+gliner2
+openpyxl
+torch --index-url https://download.pytorch.org/whl/cpu
+transformers
